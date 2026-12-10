@@ -27,8 +27,7 @@
 
 ### 📊 GitHub stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=UsamaShafique&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UsamaShafique&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=UsamaShafique&theme=tokyonight" height="165" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=UsamaShafique&theme=tokyonight&hide_border=true" />
